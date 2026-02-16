@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo mayorista | Bodega Portilla</title>
+  <meta name="description" content="Catálogo mayorista Bodega Portilla: suplementos (frascos y sobres), aceites naturales, cremas. Cotiza al instante por WhatsApp. Envíos nacionales." />
+  <meta name="keywords" content="catálogo mayorista, suplementos, aceites naturales, cremas, Bodega Portilla, Cúcuta, B2B" />
+  <!-- Actualiza la URL base si despliegas en otro dominio -->
+  <link rel="canonical" href="https://bodegaportilla.co/catalogo" />
+
+  <!-- Open Graph (WhatsApp, Facebook, etc.) -->
+  <meta property="og:title" content="Catálogo mayorista | Bodega Portilla" />
+  <meta property="og:description" content="Suplementos, aceites naturales y cremas. Cotiza al instante por WhatsApp. Envíos nacionales." />
+  <meta property="og:image" content="https://bodegaportilla.co/assets/og-image.png" />
+  <meta property="og:url" content="https://bodegaportilla.co/catalogo" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Catálogo mayorista | Bodega Portilla" />
+  <meta name="twitter:description" content="Suplementos, aceites naturales y cremas. Cotiza por WhatsApp." />
+  <meta name="twitter:image" content="https://bodegaportilla.co/assets/og-image.png" />
+
+  <meta name="theme-color" content="#1d6530" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%231d6530' width='100' height='100' rx='20'/></svg>" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Performance: preload critical CSS -->
+  <link rel="preload" href="css/main.css" as="style" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+  <header class="header" role="banner">
+    <div class="container hdr-wrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>Bodega Portilla · Mayoristas</h1>
+      </div>
+      <nav class="hdr-cta" aria-label="Navegación principal">
+        <a class="btn ghost" href="#categorias">Ver catálogos</a>
+        <a class="btn ghost" href="#actualizacion">Última actualización</a>
+        <a class="btn primary" id="whatsappTop" href="https://wa.me/573173752073?text=Hola%20somos%20empresa%20y%20queremos%20cotizar%20(B2B)" target="_blank" rel="noopener noreferrer" aria-label="Pedir por chat en WhatsApp">Pedir por chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" role="main">
+    <section class="hero">
+      <div class="container hero-card">
+        <span class="chip">Sello de calidad</span>
+        <h2>Catálogo mayorista</h2>
+        <p>Suplementos en frascos y sobres, aceites naturales y cremas. Cotiza al instante por WhatsApp y recibe envíos nacionales.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="pdfsportilla/catalogocompleto.pdf" target="_blank" rel="noopener" download>Descargar catálogo completo (PDF)</a>
+          <a class="btn primary" id="whatsappHero" href="https://wa.me/573173752073?text=Hola%20somos%20empresa%20y%20queremos%20cotizar%20(B2B)" target="_blank" rel="noopener noreferrer" aria-label="Cotizar por WhatsApp">Cotizar por WhatsApp</a>
+        </div>
+        <div class="chips">
+          <a href="#categorias" class="chip">Suplementos (frascos)</a>
+          <a href="#categorias" class="chip">Suplementos (sobres)</a>
+          <a href="#categorias" class="chip">Aceites naturales</a>
+          <a href="#categorias" class="chip">Cremas</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="categorias" class="container">
+      <h3>Buscar y filtrar</h3>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Ej: proteína, omega, colágeno..." aria-label="Buscar en el catálogo" autocomplete="off" />
+        <div class="filters">
+          <button type="button" class="filter-chip active" data-category="">Todo</button>
+          <button type="button" class="filter-chip" data-category="completo">Completo</button>
+          <button type="button" class="filter-chip" data-category="suplementos-frascos">Suplementos (frascos)</button>
+          <button type="button" class="filter-chip" data-category="suplementos-sobres">Suplementos (sobres)</button>
+          <button type="button" class="filter-chip" data-category="aceites">Aceites</button>
+          <button type="button" class="filter-chip" data-category="cremas">Cremas</button>
+        </div>
+      </div>
+      <div id="catalogGrid" class="grid" aria-label="Catálogos disponibles">
+        <!-- Cards rendered by app.js -->
+      </div>
+    </section>
+
+    <section id="actualizacion" class="container" aria-labelledby="version-heading">
+      <h2 id="version-heading" class="sr-only">Información de versión</h2>
+      <div class="meta-bar" aria-live="polite">
+        <span id="lastUpdate">Actualizado: --</span>
+        <span aria-hidden="true">|</span>
+        <a href="CHANGELOG.md" class="meta-link">Ver changelog</a>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container foot">
+      <div>
+        <strong>Disponible en Bodega Portilla</strong> · Cúcuta · Envíos nacionales
+      </div>
+      <div>
+        <a class="btn ghost" href="mailto:cotizaciones@bodegaportilla.co">cotizaciones@bodegaportilla.co</a>
+        <a class="btn primary" id="whatsappBottom" href="https://wa.me/573173752073?text=Hola%20somos%20empresa%20y%20queremos%20cotizar%20(B2B)" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 3173752073">WhatsApp 3173752073</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal PDF Preview -->
+  <div id="pdfModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-inner" role="document">
+      <div class="modal-header">
+        <h2 id="modalTitle" class="modal-title">Vista previa</h2>
+        <button type="button" id="modalClose" class="modal-close" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="modalFrame" title="Vista previa del PDF"></iframe>
+        <div id="modalFallback" class="modal-fallback" style="display:none">
+          <p>Cargando...</p>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a id="modalDownload" class="btn primary" href="#" download target="_blank" rel="noopener">Descargar PDF</a>
+        <button type="button" class="btn ghost" onclick="document.getElementById('modalClose').click()">Cerrar</button>
+      </div>
+      <p class="viewer-note" style="padding:0 20px 16px;margin:0;font-size:13px">Si no ves el PDF en móviles, descarga directamente.</p>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js" defer></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+    }
+  </script>
+</body>
+</html>

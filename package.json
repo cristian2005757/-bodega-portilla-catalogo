@@ -1,0 +1,9 @@
+{
+  "name": "catalogo-bodegaportilla",
+  "version": "1.0.0",
+  "description": "Catálogo mayorista Bodega Portilla",
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "dev": "npx serve . -l 3000"
+  }
+}

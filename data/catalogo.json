@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "id": "completo",
+      "title": "Catálogo completo",
+      "category": "completo",
+      "categoryLabel": "Completo",
+      "description": "Todos los productos: suplementos, aceites, cremas y más.",
+      "pdf": "pdfsportilla/catalogocompleto.pdf",
+      "tags": ["proteina", "omega", "colageno", "vitamina", "mineral", "aceite", "crema", "suplemento", "frascos", "sobres"]
+    },
+    {
+      "id": "suplementos-frascos",
+      "title": "Suplementos (frascos)",
+      "category": "suplementos-frascos",
+      "categoryLabel": "Suplementos (frascos)",
+      "description": "Vitaminas, minerales y mezclas en frasco. Rotación alta en retail saludable y gimnasios.",
+      "pdf": "pdfsportilla/catalogo%20suplementosfrascos.pdf",
+      "tags": ["proteina", "vitamina", "mineral", "colageno", "omega", "magnesio", "b12", "biotina", "frascos", "suplemento"]
+    },
+    {
+      "id": "suplementos-sobres",
+      "title": "Suplementos (sobres)",
+      "category": "suplementos-sobres",
+      "categoryLabel": "Suplementos (sobres)",
+      "description": "Formato práctico para porciones individuales y combos. Monodosis.",
+      "pdf": "pdfsportilla/suplementos%20sobres.pdf",
+      "tags": ["proteina", "colageno", "vitamina", "sobres", "monodosis", "porcion", "individual", "suplemento"]
+    },
+    {
+      "id": "aceites",
+      "title": "Aceites naturales",
+      "category": "aceites",
+      "categoryLabel": "Aceites naturales",
+      "description": "Coco, oliva y otros aceites prensados en frío.",
+      "pdf": "pdfsportilla/catalogoaceitesnaturales.pdf",
+      "tags": ["omega", "aceite", "coco", "oliva", "prensado en frio", "natural"]
+    },
+    {
+      "id": "cremas",
+      "title": "Cremas y untables",
+      "category": "cremas",
+      "categoryLabel": "Cremas",
+      "description": "Selección de cremas con ingredientes naturales.",
+      "pdf": "pdfsportilla/cremas.pdf",
+      "tags": ["crema", "untable", "natural", "cosmetica", "piel"]
+    }
+  ],
+  "categories": [
+    { "id": "completo", "label": "Catálogo completo" },
+    { "id": "suplementos-frascos", "label": "Suplementos (frascos)" },
+    { "id": "suplementos-sobres", "label": "Suplementos (sobres)" },
+    { "id": "aceites", "label": "Aceites naturales" },
+    { "id": "cremas", "label": "Cremas" }
+  ]
+}

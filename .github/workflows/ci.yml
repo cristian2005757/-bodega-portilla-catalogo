@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('data/catalogo.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('data/version.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('manifest.json','utf8'))"

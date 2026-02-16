@@ -50,7 +50,7 @@ Bodega Portilla es un mayorista de suplementos, aceites naturales y cremas en C√
 
 ## Demo
 
-**URL:** [Pega aqu√≠ tu URL tras desplegar en Vercel/Netlify]
+**URL:** [bodega-portilla-catalogo.vercel.app](https://bodega-portilla-catalogo.vercel.app)
 
 ---
 
